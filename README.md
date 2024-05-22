@@ -83,7 +83,7 @@ responses are working.
 
 ● Double check that the project compiles and everything works
 
-    Testing the Service
+Testing the Service
 
 Finally, start the service and test it using the provided URL.
 
